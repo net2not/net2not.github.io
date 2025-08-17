@@ -1,0 +1,149 @@
+﻿
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="vi" lang="vi">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<!-- Title -->
+	<title>Vì Sao Em Không Đến Với Tôi Ngay Lúc Này</title>
+	<!-- Import Font -->
+	<style type="text/css">
+		@font-face {
+			font-family: digit;
+			src: url('digital-7_mono.ttf') format("truetype");
+		}
+	</style>
+	<!-- Default CSS -->
+	<link href="./lib/default.css" type="text/css" rel="stylesheet">
+	<!-- Script Lib -->
+	<script type="text/javascript" src="./lib/jquery.js"></script>
+	<script type="text/javascript" src="./lib/garden.js"></script>
+	<script type="text/javascript" src="./lib/speed-writer.js"></script>
+	<!-- Font -->
+	<link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
+</head>
+
+<body>
+	<audio autoplay loop  id="playAudio">
+		<source src="./music/Giấy Gấp - Vì Sao Em Không Đến Với Tôi Ngay Lúc Này.mp3">
+	</audio>
+	<iframe src="./music/Giấy Gấp - Vì Sao Em Không Đến Với Tôi Ngay Lúc Này.mp3" allow="autoplay" style="display:none" id="iframeAudio">
+	</iframe> 
+	<audio controls id="music" style="display:none">
+
+		<source src="./music/Giấy Gấp - Vì Sao Em Không Đến Với Tôi Ngay Lúc Này.mp3" type="audio/mp3" >
+	  </audio>
+	<div id="mainDiv">
+	
+		<!--- TEXT [EDIT ONLY] -->
+		<div id="content" style="width: 1160px; height: 625px; margin-top: 40px; margin-left: 220px;">
+			<div id="code" >
+			
+				<span class="text-object">Gentleman</span> *anh = <span class="keyword">new</span> <span class="text-object">Gentleman</span>(<span class="string">"Phan Minh Toàn"</span>);<br>
+				<span class="comments">// Chính là anh. </span><br>
+				<span class="text-object">Lady</span> *em;<br>
+				<span class="keyword">while</span> (<span class="keyword">true</span>) {<br>
+				<span class="placeholder"><span class="keyword">try </span>{<br>
+				<span class="placeholder"><span class="placeholder">em = <span class="keyword">new</span> <span class="text-object">MyLove</span>(); <br>
+					<span class="placeholder">}<br>
+				<span class="placeholder"><span class="keyword">catch</span> (<span class="text-object">std</span>::bad_alloc) {<br>
+					<span class="placeholder"><span class="placeholder"><span class="keyword">continue</span>; <br>
+				<span class="placeholder">	}<br>
+				<span class="placeholder">if (em != <span class="keyword">null</span>) { <br>
+				<span class="placeholder"><span class="placeholder"><span class="keyword">break</span>;<br><span class="placeholder"></span> }</span><br> 
+				<span class="placeholder"><span class="comments">// Anh thường bị mắc kẹt trong vòng lặp này...<br></span>
+				<span class="placeholder"><span class="comments">// ... gần như là vĩnh cữu nếu em không xuất hiện!<br></span>
+				}<br>
+					<span class="keyword">try</span> {<br>
+					<span class="placeholder"><span class="keyword">while</span> (<span class="keyword">true</span>) {<br>
+					<span class="placeholder"><span class="placeholder"><span class="keyword">switch</span> (em-&gt;<span class="text-object">status</span>()) {<br>
+					<span class="placeholder"><span class="placeholder"><span class="placeholder"></span><span class="keyword">case</span><span class="string"> "đói bụng"</span>: anh-&gt;<span class="text-object">feed</span>(em);<span class="keyword"> break</span>; <br>
+					<span class="placeholder"><span class="placeholder"><span class="placeholder"></span><span class="keyword">case</span><span class="string"> "mệt mõi"</span>: anh-&gt;<span class="text-object">hug</span>(em);<span class="keyword"> break</span>; <br>
+					<span class="placeholder"><span class="placeholder"><span class="placeholder"></span><span class="keyword">case</span><span class="string"> "buồn ngủ"</span>: anh-&gt;<span class="text-object">sleep</span>(em);<span class="keyword"> break</span>; <br>
+					<span class="placeholder"><span class="placeholder"><span class="placeholder"></span><span class="keyword">default</span>: anh-&gt;<span class="text-object">love</span>(em).<span class="text-object">everyday</span>();<span class="keyword"> break</span>; <br>
+					<span class="placeholder"><span class="placeholder">}<br>
+					<span class="placeholder">}<br>
+				}<br>
+				<span class="keyword">catch</span> (<span class="text-object">MyLove</span>::DoNotLoveMe) { <br>
+				<span class="placeholder"><span class="comments">// Một ngày nào đó, anh sẽ nhìn lại thông báo này.<br></span>
+				<span class="placeholder">anh-&gt;<span class="text-object">believeInLove</span>(<span class="keyword">false</span>); <br>
+				<span class="placeholder"><span class="comments">  // Anh sẽ không bao giờ tin vào tình yêu nào nữa...<br></span>
+				<span class="placeholder">sys.<span class="text-object">exit</span>(<span class="text-number">-1</span>); <br>
+				<span class="placeholder"><span class="comments">// ... cho đến khi nó được khởi động lại!</span><br>
+				}<br>
+			</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+			<div id="loveHeart">
+				<canvas id="garden" width="670" height="625"></canvas>
+				<div id="words">
+					<div id="messages">
+						&nbsp;&nbsp;Anh đã chờ em chờ em trong &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						<div id="elapseClock">&nbsp;&nbsp;&nbsp;&nbsp;<span class="digit"></span> ngày <span class="digit"></span> giờ <span class="digit"><br>&nbsp;&nbsp;</span> phút <span class="digit"></span> giây</div>
+					</div>
+				</div>
+                <div id="words2">
+                     <div id="loveu">
+						            Tìm em trong muôn kiếp người
+                         <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;thì mất bao lâu. &nbsp;&nbsp;
+						<div class="signature">&nbsp;&nbsp;&nbsp;Cuối ngày - The Flob</div>
+				     </div>
+                </div>
+			</div>
+		</div>
+        </div>
+		<!--- END TEXT [EDIT ONLY] -->
+		
+
+		<p></b></p>
+	</div>
+	
+	<!-- Time & Canvas -->
+	<script type="text/javascript">
+		function PlayMusic() {
+
+		var play=document.getElementById("music");
+		play.play();
+		}
+
+		$(document).mousemove(function(){
+			setTimeout(PlayMusic,3000);
+		})
+		var isChrome = /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+		if (!isChrome){
+			$('#iframeAudio').remove()
+		}
+		else {
+			$('#playAudio').remove() // just to make sure that it will not have 2x audio in the background 
+		}
+		var offsetX = $("#loveHeart").width() / 2; //Set size Width
+		var offsetY = $("#loveHeart").height() / 2 - 55; //Set size Height
+		var nolovetime = new Date();
+		nolovetime.setFullYear(2022, 2, 1); // (years, month, days)
+		nolovetime.setHours(22);
+		nolovetime.setMinutes(38);
+		nolovetime.setSeconds(0);
+		nolovetime.setMilliseconds(0);
+		
+		if (!document.createElement('canvas').getContext) {
+			var msg = document.createElement("div");
+			msg.id = "errorMsg";
+			msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+"; //No JS
+			document.body.appendChild(msg);
+			$("#code").css("display", "none")
+		    document.execCommand("stop");
+		} else {
+			setTimeout(function () {
+				startHeartAnimation();
+			}, 69500);
+
+			timeElapse(nolovetime);
+			setInterval(function () {
+				timeElapse(nolovetime);
+			}, 500);
+
+			$("#code").typewriter();
+		}
+	</script>
+
+
+</body></html>
